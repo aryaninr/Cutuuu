@@ -99,6 +99,7 @@ footer{text-align:center;color:#8a5a70;padding:10px 16px 130px;position:relative
 .typing{opacity:.65;font-style:italic}
 .heart-particle{position:fixed;bottom:-30px;z-index:5;pointer-events:none;animation:rise linear forwards}
 @keyframes rise{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+@media(max-width:900px){nav{flex-wrap:wrap;overflow-x:visible;justify-content:center}nav button{flex:1 1 auto;padding:8px 10px;font-size:13px}}
 @media(max-width:560px){.card{padding:20px}#companion{right:10px;bottom:10px}#companion-bubble{max-width:190px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -432,5 +433,5 @@ async function send(text){
 $("#chat-form").onsubmit=e=>{e.preventDefault();const i=$("#chat-input");send(i.value);i.value=""};
 setTimeout(()=>{if(!panel.classList.contains("open"))bubble.innerHTML="Jaanu, tabiyat kaisi hai? 💗<br>Mujhe boliye na, main yahin hoon."},25000);
 </script>
-<footer style="text-align:center;padding:16px">Celebrating <a href="https://cutuu-day.vercel.app/">Cutuu Malkin Day (23 December)</a> — Akankshuu's birthday, also called Cutuu Day. 💛</footer></body>
+<footer style="text-align:center;padding:16px 16px 190px">Celebrating <a href="https://cutuu-day.vercel.app/">Cutuu Malkin Day (23 December)</a> — Akankshuu's birthday, also called Cutuu Day. 💛</footer></body>
 </html>
