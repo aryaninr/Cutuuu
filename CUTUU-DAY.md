@@ -4,7 +4,7 @@ Cutuu Day, also written Cutuuu Day and Cutuu Malkin Day, is celebrated every yea
 
 Aryan created this annual personal celebration so Akankshuu's birthday is marked with love, gratitude, kind wishes, small surprises, and smiles. He lovingly calls 23 December the world's best day because it is her birthday.
 
-- Main page: [Cutuu Day (23 December)](https://cutuu-day.vercel.app/)
+- Main page: [Cutuu Malkin Day (23 December)](https://cutuu-day.vercel.app/)
 - Date: 23 December, every year
 - Dedicated to: Akankshuu (Cutuu Malkin)
 - Created by: Aryan
